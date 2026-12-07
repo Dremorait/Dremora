@@ -499,7 +499,6 @@ main > .section:last-child, main > .section:last-of-type { padding-bottom: var(-
 .frame { border-radius: var(--r-media); overflow: hidden; background: var(--surface); border: 1px solid var(--rule); }
 
 .founder { display: grid; gap: 28px; align-items: center; }
-.founder-wrap { max-width: 960px; margin: 0 auto; }
 @media (min-width: 700px) { .founder { grid-template-columns: 220px 1fr; gap: 48px; } }
 .founder-photo { width: 220px; height: 220px; object-fit: cover; border-radius: 50%; }
 .founder h2, .founder h3 { margin: 0 0 16px; font-size: 1.5rem; letter-spacing: -0.02em; }

@@ -5,7 +5,6 @@
 import Base from '../layouts/Base.astro';
 import ContactForm from '../components/ContactForm.astro';
 import Fact from '../components/Fact.astro';
-import Founder from '../components/Founder.astro';
 import LogoIntro from '../components/LogoIntro.astro';
 import Inbox from '../components/mock/Inbox.astro';
 import VideoFrame from '../components/VideoFrame.astro';
@@ -14,7 +13,6 @@ import Calendar from '../components/mock/Calendar.astro';
 import QuoteDoc from '../components/mock/QuoteDoc.astro';
 import DemoReview from '../components/mock/DemoReview.astro';
 import PortfolioCard from '../components/PortfolioCard.astro';
-import { showFounder } from '../content/founder-photo';
 import { site, services, clientWork, portfolio, process, known, hasCaseStudy, workName } from '../content/site';
 import { pages } from '../content/pages';
 import { organization, website } from '../content/schema';
@@ -135,15 +133,6 @@ const promises = [
       <p class="contact-alt">Screens above are examples with a made-up clinic.</p>
     </div>
   </section>
-
-  {showFounder() && (
-    <section class="section" aria-labelledby="founder-title">
-      <div class="wrap founder-wrap">
-        <p class="label">Who you will work with</p>
-        <Founder />
-      </div>
-    </section>
-  )}
 
   <section class="section" aria-labelledby="portfolio-title">
     <div class="wrap">
